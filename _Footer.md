@@ -1,4 +1,6 @@
-![Main Money](https://imgur.com/s2B8uLQ)
+Main Money
+
+[https://imgur.com/s2B8uLQ](https://imgur.com/s2B8uLQ)
 
 
 ![CMD](https://imgur.com/JED4dvu)
