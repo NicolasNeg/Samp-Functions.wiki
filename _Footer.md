@@ -13,4 +13,4 @@ Command
 https://imgur.com/JED4dvu
 
 
-![Money after using the command] (https://imgur.com/UoR2UhS)
+![Money after using the command](https://imgur.com/UoR2UhS)
