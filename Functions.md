@@ -26,7 +26,6 @@ https://imgur.com/UoR2UhS
 ***
 # SetPlayerHair
 
-*** 
 This function is to put a hair on the player, it is used in the following way: `SetPlayerHair(playerid, hair_type, slot)`
 the slot is the index, watch out for that (the hair type is integer 1-4)
 
@@ -53,8 +52,7 @@ https://imgur.com/K2EJzIj
 
 ***
 
-
 # CreateDialog 
-***
+
 Soon...
 ***
