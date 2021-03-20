@@ -5,24 +5,16 @@
 
 This function to give fixed money to the player, unlike `GivePlayerMoney`, does not add to him but if he has 1000 with `SetPlayerMoney(playerid, 1500);` the player's money will be 1500 not 2500.
 
-* Main Money
-
-[Click here](https://imgur.com/s2B8uLQ)
+* Main Money [Click here](https://imgur.com/s2B8uLQ)
 
 
-* Command structure
-
-[Click here](https://imgur.com/Qbp6JOd)
+* Command structure [Click here](https://imgur.com/Qbp6JOd)
 
 
-* Command
-
-[Click here](https://imgur.com/JED4dvu)
+* Command [Click here](https://imgur.com/JED4dvu)
 
 
-* Money after using the command
-
-[Click here](https://imgur.com/UoR2UhS)
+* Money after using the command [Click here](https://imgur.com/UoR2UhS)
 
 ***
 # SetPlayerHair
