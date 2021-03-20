@@ -1,4 +1,5 @@
-Welcome to the Samp-Functions wiki!
+### _Welcome to the Samp-Functions wiki!_
+***
 
 # SetPlayerMoney
 
