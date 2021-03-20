@@ -25,8 +25,32 @@ https://imgur.com/UoR2UhS
 
 ***
 
+**SetPlayerHair** This function is to put a hair on the player, it is used in the following way: `SetPlayerHair(playerid, hair_type, slot)`
+the slot is the index, watch out for that (the hair type is integer 1-4)
 
-**SetPlayerHair** Soon...
+* Command structure
+
+https://imgur.com/jLh1JU8
+
+* Initial cj hair
+
+https://imgur.com/undefined
+
+* How to use cmd
+
+https://imgur.com/kbNF6qZ
+
+* Using Command
+
+https://imgur.com/RMBQDg0
+
+* Hair final
+
+https://imgur.com/K2EJzIj
+
+
+***
+
 
 **CreateDialog** Soon...
 
