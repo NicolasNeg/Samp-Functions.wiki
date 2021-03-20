@@ -40,9 +40,8 @@ the slot is the index, watch out for that (the hair type is integer 1-4)
 This function is created by textdraws, it is easy to use and it is by dialogids (integers)
 
 `CreateDialog (playerid, DIALOG_ID, DIALOG_CAPTION [], DIALOG_INFO [], DIALOG_BTN1 [], DIALOG_BTN2 [])`
-Callback:
 
-`public OnPlayerDGResponse (playerid, response, DG_ID)`
+Callback: `public OnPlayerDGResponse (playerid, response, DG_ID)`
 
 * img [Click here](https://imgur.com/DI5fpEQ)
 
