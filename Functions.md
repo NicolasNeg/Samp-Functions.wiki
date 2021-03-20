@@ -45,6 +45,7 @@ Callback: `public OnPlayerDGResponse (playerid, response, DG_ID)`
 
 * img [Click here](https://imgur.com/DI5fpEQ)
 
+* Example [Click here](https://imgur.com/DCSqedG)
 ***
 
 # Other... 
