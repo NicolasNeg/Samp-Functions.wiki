@@ -1,4 +1,4 @@
-# Welcome to the Callbacks wiki Samp-Functions
+Welcome to the Callbacks wiki Samp-Functions
 
 
 ***
