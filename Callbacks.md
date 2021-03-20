@@ -6,9 +6,9 @@ Welcome to the Callbacks wiki Samp-Functions
 
 this callback is called when a player response to a Dialogid
 
-public OnPlayerDGResponse(playerid, response, DG_ID)
+`public OnPlayerDGResponse(playerid, response, DG_ID)`
 
-can be use how the samp version OnDialogResponse
+can be use how the samp version `OnDialogResponse`
 
 `switch(DG_ID)`
 
