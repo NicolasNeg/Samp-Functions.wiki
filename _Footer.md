@@ -1,1 +1,1 @@
-Discord: https://www.discord.gg/hKhPSwktmx
+[Discord](https://www.discord.gg/hKhPSwktmx)
