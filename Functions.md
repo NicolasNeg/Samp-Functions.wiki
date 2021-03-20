@@ -57,3 +57,6 @@ https://imgur.com/K2EJzIj
 
 Soon...
 ***
+
+# Other... 
+[Ideas](https://github.com/NicolasNeg/Samp-Functions/discussions/categories/ideas)
