@@ -1,3 +1,23 @@
 # Welcome to the Callbacks wiki Samp-Functions
 
-[https://imgur.com/s2B8uLQ](a)
+
+***
+# OnPlayerDGResponse
+
+this callback is called when a player response to a Dialogid
+
+public OnPlayerDGResponse(playerid, response, DG_ID)
+
+can be use how the samp version OnDialogResponse
+
+`switch(DG_ID)`
+
+*** 
+# OnDGCreated
+
+this callback is called when a dialog is created...
+
+`public OnDGCreated(DG_ID)`
+
+*** 
+# More coming soon...
