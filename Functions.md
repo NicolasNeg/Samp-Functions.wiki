@@ -22,25 +22,15 @@ This function to give fixed money to the player, unlike `GivePlayerMoney`, does 
 This function is to put a hair on the player, it is used in the following way: `SetPlayerHair(playerid, hair_type, slot)`
 the slot is the index, watch out for that (the hair type is integer 1-4)
 
-* Command structure
+* Command structure [Click here](https://imgur.com/jLh1JU8)
 
-[Click here](https://imgur.com/jLh1JU8)
+* Initial cj hair [Click here](https://imgur.com/xisGQbs)
 
-* Initial cj hair
+* How to use cmd [Click here](https://imgur.com/kbNF6qZ)
 
-[Click here](https://imgur.com/xisGQbs)
+* Using Command [Click here](https://imgur.com/RMBQDg0)
 
-* How to use cmd
-
-[Click here](https://imgur.com/kbNF6qZ)
-
-* Using Command
-
-[Click here](https://imgur.com/RMBQDg0)
-
-* Hair final
-
-[Click here](https://imgur.com/K2EJzIj)
+* Hair final [Click here](https://imgur.com/K2EJzIj)
 
 
 ***
@@ -54,9 +44,7 @@ Callback:
 
 `public OnPlayerDGResponse (playerid, response, DG_ID)`
 
-* img
-
-[Click here](https://imgur.com/DI5fpEQ)
+* img [Click here](https://imgur.com/DI5fpEQ)
 
 ***
 
