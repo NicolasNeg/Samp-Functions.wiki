@@ -5,24 +5,24 @@
 
 This function to give fixed money to the player, unlike `GivePlayerMoney`, does not add to him but if he has 1000 with `SetPlayerMoney(playerid, 1500);` the player's money will be 1500 not 2500.
 
-1. Main Money
+* Main Money
 
-https://imgur.com/s2B8uLQ
-
-
-2. Command structure
-
-https://imgur.com/Qbp6JOd
+[Click here](https://imgur.com/s2B8uLQ)
 
 
-3. Command
+* Command structure
 
-https://imgur.com/JED4dvu
+[Click here](https://imgur.com/Qbp6JOd)
 
 
-4. Money after using the command
+* Command
 
-https://imgur.com/UoR2UhS
+[Click here](https://imgur.com/JED4dvu)
+
+
+* Money after using the command
+
+[Click here](https://imgur.com/UoR2UhS)
 
 ***
 # SetPlayerHair
@@ -32,30 +32,40 @@ the slot is the index, watch out for that (the hair type is integer 1-4)
 
 * Command structure
 
-https://imgur.com/jLh1JU8
+[Click here](https://imgur.com/jLh1JU8)
 
 * Initial cj hair
 
-https://imgur.com/undefined
+[Click here](https://imgur.com/xisGQbs)
 
 * How to use cmd
 
-https://imgur.com/kbNF6qZ
+[Click here](https://imgur.com/kbNF6qZ)
 
 * Using Command
 
-https://imgur.com/RMBQDg0
+[Click here](https://imgur.com/RMBQDg0)
 
 * Hair final
 
-https://imgur.com/K2EJzIj
+[Click here](https://imgur.com/K2EJzIj)
 
 
 ***
 
 # CreateDialog 
 
-Soon...
+This function is created by textdraws, it is easy to use and it is by dialogids (integers)
+
+`CreateDialog (playerid, DIALOG_ID, DIALOG_CAPTION [], DIALOG_INFO [], DIALOG_BTN1 [], DIALOG_BTN2 [])`
+Callback:
+
+`public OnPlayerDGResponse (playerid, response, DG_ID)`
+
+* img
+
+[Click here](https://imgur.com/DI5fpEQ)
+
 ***
 
 # Other... 
