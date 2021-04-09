@@ -1,1 +1,1 @@
-[Discord](https://www.discord.gg/hKhPSwktmx)
+Can you join to the [Discord](https://discord.gg/6hnE3HsqHZ)
