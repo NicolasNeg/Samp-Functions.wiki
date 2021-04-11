@@ -46,5 +46,51 @@ Callback: `public OnPlayerDGResponse (playerid, response, DG_ID)`
 * Example [Click here](https://imgur.com/VnXdokG)
 ***
 
+# SetPlayerCash
+
+This functions set player cash
+
+`SetPlayerCash(playerid, money)`
+
+*** 
+
+# GivePlayerCash
+
+This function give player cash.
+
+`GivePlayerCash(playerid, money)`
+
+*** 
+
+# IsCashShowed
+
+If the cash is showed return true or 1
+
+`IsCashShowed(playerid)`
+
+***
+
+# ResetPlayerCash
+
+This function reset (to 0) the player cash.
+
+`ResetPlayerCash(playerid)`
+
+*** 
+# ShowCash
+
+This function show the player cash (TD) 
+
+`ShowCash(playerid)`
+
+*** 
+
+# HideCash
+
+This function hide the player cash (TD)
+
+`HideCash(playerid)`
+
+***
 # Other... 
 [Ideas](https://github.com/NicolasNeg/Samp-Functions/discussions/categories/ideas)
