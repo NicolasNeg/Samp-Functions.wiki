@@ -20,4 +20,11 @@ this callback is called when a dialog is created...
 `public OnDGCreated(DG_ID)`
 
 *** 
+# OnPlayerCashUpdate
+
+this callback is called when the cash player update
+
+`OnPlayerCashUpdate(playerid, money)`
+
+*** 
 # More coming soon...
