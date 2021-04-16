@@ -92,5 +92,24 @@ This function hide the player cash (TD)
 `HideCash(playerid)`
 
 ***
+# Radio_State(playerid)
+this function turn on the radio or turn off the radio
+
+***
+# GetFreq(playerid) 
+This function return the freq of the playerid (Example: 12.0)
+
+***
+# SendRadioMessage(playerid, Float: freq, const message[])
+This function send the radio message to all the users have the same freq of the playerid
+
+*** 
+# GetState(playerid)
+This function return the state of the playerid freq (Example: `FREQ_STATE_JOIN` the playerid join a new freq)
+
+***
+# SetFreq(playerid, Float: freq)
+Set the frequence "freq". (Example: `SetFreq(playerid, 13.5)`)
+***
 # Other... 
 [Ideas](https://github.com/NicolasNeg/Samp-Functions/discussions/categories/ideas)
