@@ -28,8 +28,10 @@ this callback is called when the cash player update
 
 ***
 
-# OnPlayerChangeFreq(playerid, Float: freq, oldstate_, newstate_)
+# OnPlayerChangeFreq
 
 This callback is called when the player change freq or the state.
+`OnPlayerChangeFreq(playerid, Float: freq, oldstate_, newstate_)`
+
 *** 
 # More coming soon...
